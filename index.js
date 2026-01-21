@@ -1,5 +1,5 @@
 function saludar(nombre) {
-    console.log(`Hola ${nombre}`)
+    console.log(`Hola ${nombre.toUpperCase()}`)
 }
 
 function sumar(a,b){
@@ -9,3 +9,4 @@ function sumar(a,b){
 function multiplicar(a,b){
     return a * b
 }
+
